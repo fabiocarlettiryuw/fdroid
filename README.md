@@ -1,5 +1,19 @@
 # <img src="icona.png" width="40" alt=""> Catalogo F-Droid di Fabio Carletti aka Ryuw
 
+```text
+        .-"""""""""-.
+      .'  .-------.  '.
+     /  .'         '.  \
+    |  +-------------+  |
+   .-. |             | .-.     A S C O L T A R I O
+   | |=|    o   o    |=| |     cerca nel parlato dei video
+   | |=|     \_/     |=| |
+   '-' |             | '-'     catalogo F-Droid
+       |  =========  |         di Fabio Carletti aka Ryuw
+       |  =====      |
+       +-------------+
+```
+
 Le mie app Android, con gli aggiornamenti automatici in [F-Droid](https://f-droid.org). È un catalogo personale: non fa parte di quello ufficiale.
 
 ## Aggiungerlo
