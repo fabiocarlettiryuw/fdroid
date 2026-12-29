@@ -1,0 +1,24 @@
+Categories:
+  - Multimedia
+  - Science & Education
+AntiFeatures:
+  NonFreeNet:
+    en-US: Videos can come from YouTube, a non-free service. PeerTube and media.ccc.de work too.
+    it: I video possono arrivare da YouTube, un servizio non libero. Funziona anche con PeerTube e media.ccc.de.
+License: GPL-3.0-or-later
+AuthorName: Fabio Carletti aka Ryuw
+AuthorWebSite: https://fabiocarletti.it
+WebSite: https://github.com/fabiocarlettiryuw/ascoltario
+SourceCode: https://github.com/fabiocarlettiryuw/ascoltario
+IssueTracker: https://github.com/fabiocarlettiryuw/ascoltario/issues
+Changelog: https://github.com/fabiocarlettiryuw/ascoltario/releases
+
+Name: Ascoltario
+
+# Il catalogo accetta solo APK firmati con la chiave di Ascoltario.
+AllowedAPKSigningKeys: cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05
+
+# Una voce per versione, aggiunta da pubblica.sh. Lega le novità in changelogs/ alla versione giusta.
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1

@@ -1,0 +1,1 @@
+First release: transcript search, notes tied to the minute, study paths, audio-only mode and background playback.

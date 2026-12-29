@@ -1,0 +1,147 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Fabio Carletti aka Ryuw"
+    },
+    "description": {
+      "en-US": "Le app Android di Fabio Carletti, firmate e pubblicate da lui."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icona.png",
+        "sha256": "4508611a6ee9696a2d5fc155cbfdeb74baa577acfa8c2eca3e74c1d4ae777efa",
+        "size": 24549
+      }
+    },
+    "address": "https://fabiocarlettiryuw.github.io/fdroid/repo",
+    "timestamp": 1798548749000,
+    "antiFeatures": {
+      "NonFreeNet": {
+        "name": {
+          "en-US": "Non-Free Network Services",
+          "it": "Servizi di rete non liberi"
+        },
+        "description": {
+          "en-US": "This app promotes or depends on a non-free network service",
+          "it": "Questa app promuove o usa un servizio di rete non libero"
+        }
+      }
+    },
+    "categories": {
+      "Multimedia": {
+        "name": {
+          "en-US": "Multimedia",
+          "it": "Multimedia"
+        }
+      },
+      "Science & Education": {
+        "name": {
+          "en-US": "Science & Education",
+          "it": "Scienza e istruzione"
+        }
+      }
+    }
+  },
+  "packages": {
+    "io.github.fabiocarlettiryuw.ascoltario": {
+      "metadata": {
+        "added": 1798548529000,
+        "categories": [
+          "Multimedia",
+          "Science & Education"
+        ],
+        "changelog": "https://github.com/fabiocarlettiryuw/ascoltario/releases",
+        "issueTracker": "https://github.com/fabiocarlettiryuw/ascoltario/issues",
+        "lastUpdated": 1798548529000,
+        "license": "GPL-3.0-or-later",
+        "sourceCode": "https://github.com/fabiocarlettiryuw/ascoltario",
+        "webSite": "https://github.com/fabiocarlettiryuw/ascoltario",
+        "authorName": "Fabio Carletti aka Ryuw",
+        "authorWebSite": "https://fabiocarletti.it",
+        "name": {
+          "en-US": "Ascoltario"
+        },
+        "summary": {
+          "en-US": "Search what is said in videos and jump to the exact sentence",
+          "it": "Cerca nel parlato dei video e riparti dalla frase esatta"
+        },
+        "description": {
+          "en-US": "Ascoltario is for learning from videos. Type a word: the app finds where it is spoken, highlights it and plays the video from there.\n\n- The transcript follows the voice. Tap a line to jump to it.\n- Notes remember their minute and export to Markdown.\n- Study paths put lessons from different channels in order and are shared as a file.\n- Background playback and an audio-only mode.\n- No Shorts, no endless feed, no recommended videos.\n\nIt works with YouTube, PeerTube and media.ccc.de, with no account and no usage statistics. Notes and progress stay on the phone.\n\nSearch works only on videos with subtitles. The interface is in Italian.\n",
+          "it": "Ascoltario serve a studiare con i video. Scrivi una parola: l'app la trova nel parlato, la evidenzia e fa partire il video da quel punto.\n\n- La trascrizione scorre insieme alla voce. Tocca una riga e il video salta lì.\n- Gli appunti ricordano il minuto e si esportano in Markdown.\n- I percorsi mettono in ordine lezioni di canali diversi e si condividono come file.\n- Funziona in secondo piano e ha la modalità solo audio.\n- Nessuno Short, nessun flusso infinito, nessun video consigliato.\n\nFunziona con YouTube, PeerTube e media.ccc.de, senza account né statistiche d'uso. Appunti e avanzamento restano nel telefono.\n\nLa ricerca funziona solo con i video che hanno i sottotitoli.\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/io.github.fabiocarlettiryuw.ascoltario/en-US/icon_PkCpW5gTRUNKjaPDlqWvMiG7_Gq1EDi6i_ljR0Kbq0k=.png",
+            "sha256": "3e40a95b981345434a8da3c396a5af3221bbfc6ab51038ba8bf96347429bab49",
+            "size": 25075
+          },
+          "it": {
+            "name": "/io.github.fabiocarlettiryuw.ascoltario/it/icon_PkCpW5gTRUNKjaPDlqWvMiG7_Gq1EDi6i_ljR0Kbq0k=.png",
+            "sha256": "3e40a95b981345434a8da3c396a5af3221bbfc6ab51038ba8bf96347429bab49",
+            "size": 25075
+          }
+        },
+        "preferredSigner": "cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05"
+      },
+      "versions": {
+        "c2b24f76192cafb2005f64c2a37298c1087bccbb838a650ee1b8bba9a73d48ca": {
+          "added": 1798548529000,
+          "file": {
+            "name": "/ascoltario-0.1.0.apk",
+            "sha256": "c2b24f76192cafb2005f64c2a37298c1087bccbb838a650ee1b8bba9a73d48ca",
+            "size": 14453823
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 23,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "io.github.fabiocarlettiryuw.ascoltario.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Videos can come from YouTube, a non-free service. PeerTube and media.ccc.de work too.",
+              "it": "I video possono arrivare da YouTube, un servizio non libero. Funziona anche con PeerTube e media.ccc.de."
+            }
+          },
+          "whatsNew": {
+            "en-US": "First release: transcript search, notes tied to the minute, study paths, audio-only mode and background playback.\n",
+            "it": "Prima versione: ricerca nel parlato, appunti legati al minuto, percorsi di studio, solo audio e ascolto in secondo piano.\n"
+          }
+        }
+      }
+    }
+  }
+}

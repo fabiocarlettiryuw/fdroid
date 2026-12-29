@@ -1,0 +1,11 @@
+Ascoltario is for learning from videos. Type a word: the app finds where it is spoken, highlights it and plays the video from there.
+
+- The transcript follows the voice. Tap a line to jump to it.
+- Notes remember their minute and export to Markdown.
+- Study paths put lessons from different channels in order and are shared as a file.
+- Background playback and an audio-only mode.
+- No Shorts, no endless feed, no recommended videos.
+
+It works with YouTube, PeerTube and media.ccc.de, with no account and no usage statistics. Notes and progress stay on the phone.
+
+Search works only on videos with subtitles. The interface is in Italian.

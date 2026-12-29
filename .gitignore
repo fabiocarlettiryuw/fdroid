@@ -1,0 +1,7 @@
+# Contiene percorsi di questo computer. La chiave e la password stanno fuori dal progetto.
+/config.yml
+/tmp/
+/repo/status/
+*.p12
+*.jks
+collega-ascoltario.sh

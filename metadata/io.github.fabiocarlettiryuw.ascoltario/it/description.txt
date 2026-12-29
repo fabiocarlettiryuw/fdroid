@@ -1,0 +1,11 @@
+Ascoltario serve a studiare con i video. Scrivi una parola: l'app la trova nel parlato, la evidenzia e fa partire il video da quel punto.
+
+- La trascrizione scorre insieme alla voce. Tocca una riga e il video salta lì.
+- Gli appunti ricordano il minuto e si esportano in Markdown.
+- I percorsi mettono in ordine lezioni di canali diversi e si condividono come file.
+- Funziona in secondo piano e ha la modalità solo audio.
+- Nessuno Short, nessun flusso infinito, nessun video consigliato.
+
+Funziona con YouTube, PeerTube e media.ccc.de, senza account né statistiche d'uso. Appunti e avanzamento restano nel telefono.
+
+La ricerca funziona solo con i video che hanno i sottotitoli.

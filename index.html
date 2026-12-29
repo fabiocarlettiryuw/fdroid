@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogo F-Droid di Fabio Carletti</title>
+<meta name="description" content="Installa Ascoltario con F-Droid e ricevi gli aggiornamenti.">
+<link rel="icon" href="icona.png">
+<style>
+  :root { --fondo: #f4f6ff; --carta: #fff; --testo: #14213d; --tenue: #4d5875; --blu: #2742cc; --sublu: #fff; --linea: #d5dcf7; }
+  @media (prefers-color-scheme: dark) { :root { --fondo: #0f1530; --carta: #192145; --testo: #eef1ff; --tenue: #b4bddd; --blu: #e4f43c; --sublu: #14213d; --linea: #303b6d; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--testo); font: 17px/1.55 system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 20px 56px; }
+  .testa { display: flex; gap: 18px; align-items: center; }
+  .testa img { width: 84px; height: 84px; flex: none; }
+  h1 { font-size: 1.9rem; line-height: 1.15; margin: 0; }
+  h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+  p { margin: 0 0 12px; }
+  .testa p { margin: 4px 0 0; color: var(--tenue); }
+  .bottone { display: block; margin: 28px 0 12px; padding: 16px 20px; border-radius: 14px; background: var(--blu); color: var(--sublu); font-weight: 700; text-align: center; text-decoration: none; }
+  .bottone:focus-visible, a:focus-visible { outline: 3px solid var(--testo); outline-offset: 3px; }
+  a { color: var(--blu); }
+  .carta { background: var(--carta); border: 1px solid var(--linea); border-radius: 14px; padding: 16px; }
+  code { font: 0.85rem/1.5 ui-monospace, monospace; overflow-wrap: anywhere; }
+  .qr { display: none; }
+  @media (min-width: 620px) { .qr { display: block; } .qr img { width: 210px; background: #fff; border-radius: 10px; padding: 8px; display: block; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="testa">
+    <img src="icona.png" alt="">
+    <div>
+      <h1>Ascoltario</h1>
+      <p>Cerca nel parlato dei video e riparti dalla frase esatta.</p>
+    </div>
+  </div>
+
+  <a class="bottone" href="fdroidrepos://fabiocarlettiryuw.github.io/fdroid/repo?fingerprint=19B2054419206C1E4962F758383EB7AACCB98DA7CDC76BB7978C70A48238BACF">Aggiungi a F-Droid</a>
+  <p>Serve <a href="https://f-droid.org">F-Droid</a> già installato. Dopo l'aggiunta cerca "Ascoltario": anche gli aggiornamenti arriveranno da lì.</p>
+
+  <section class="qr">
+    <h2>Dal computer</h2>
+    <p>Inquadra il codice con il telefono.</p>
+    <img src="repo/index.png" alt="Codice QR con l'indirizzo del catalogo">
+  </section>
+
+  <h2>Se il pulsante non si apre</h2>
+  <p>In F-Droid vai nelle impostazioni dei repository, aggiungine uno e incolla questo indirizzo:</p>
+  <p class="carta"><code>https://fabiocarlettiryuw.github.io/fdroid/repo?fingerprint=19B2054419206C1E4962F758383EB7AACCB98DA7CDC76BB7978C70A48238BACF</code></p>
+
+  <h2>Di chi è questo catalogo</h2>
+  <p>È il catalogo personale di Fabio Carletti aka Ryuw, non quello ufficiale di F-Droid. L'APK è lo stesso delle <a href="https://github.com/fabiocarlettiryuw/ascoltario/releases">release su GitHub</a>, con la stessa firma. Il codice è libero: <a href="https://github.com/fabiocarlettiryuw/ascoltario">ascoltario</a>.</p>
+</main>
+</body>
+</html>
