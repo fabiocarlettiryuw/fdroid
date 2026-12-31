@@ -1,0 +1,15 @@
+{
+  "repo": {
+    "timestamp": 1798718519000
+  },
+  "packages": {
+    "io.github.fabiocarlettiryuw.ascoltario": {
+      "metadata": {
+        "description": {
+          "en-US": "Ascoltario is for learning from videos. Type a word: the app finds where it is spoken, highlights it and plays the video from there.\n\n- The transcript follows the voice. Tap a line to jump to it.\n- Notes remember their minute and export to Markdown.\n- Study paths put lessons from different channels in order and are shared as a file.\n- Background playback and an audio-only mode.\n- Live radio from around the world, by country and genre.\n- Videos from PeerTube and media.ccc.de can be kept for studying offline.\n- No Shorts, no endless feed, no recommended videos.\n\nIt works with YouTube, PeerTube and media.ccc.de, with no account and no usage statistics. Notes and progress stay on the phone.\n\nSearch works only on videos with subtitles. The interface is in Italian.\n",
+          "it": "Ascoltario serve a studiare con i video. Scrivi una parola: l'app la trova nel parlato, la evidenzia e fa partire il video da quel punto.\n\n- La trascrizione scorre insieme alla voce. Tocca una riga e il video salta lì.\n- Gli appunti ricordano il minuto e si esportano in Markdown.\n- I percorsi mettono in ordine lezioni di canali diversi e si condividono come file.\n- Funziona in secondo piano e ha la modalità solo audio.\n- Radio in diretta da tutto il mondo, da esplorare per Paese e genere.\n- I video di PeerTube e media.ccc.de si possono salvare per studiare senza rete.\n- Nessuno Short, nessun flusso infinito, nessun video consigliato.\n\nFunziona con YouTube, PeerTube e media.ccc.de, senza account né statistiche d'uso. Appunti e avanzamento restano nel telefono.\n\nLa ricerca funziona solo con i video che hanno i sottotitoli.\n"
+        }
+      }
+    }
+  }
+}

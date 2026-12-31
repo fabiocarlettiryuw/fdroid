@@ -4,6 +4,8 @@ Ascoltario serve a studiare con i video. Scrivi una parola: l'app la trova nel p
 - Gli appunti ricordano il minuto e si esportano in Markdown.
 - I percorsi mettono in ordine lezioni di canali diversi e si condividono come file.
 - Funziona in secondo piano e ha la modalità solo audio.
+- Radio in diretta da tutto il mondo, da esplorare per Paese e genere.
+- I video di PeerTube e media.ccc.de si possono salvare per studiare senza rete.
 - Nessuno Short, nessun flusso infinito, nessun video consigliato.
 
 Funziona con YouTube, PeerTube e media.ccc.de, senza account né statistiche d'uso. Appunti e avanzamento restano nel telefono.

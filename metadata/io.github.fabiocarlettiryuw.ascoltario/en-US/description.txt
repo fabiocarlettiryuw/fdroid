@@ -4,6 +4,8 @@ Ascoltario is for learning from videos. Type a word: the app finds where it is s
 - Notes remember their minute and export to Markdown.
 - Study paths put lessons from different channels in order and are shared as a file.
 - Background playback and an audio-only mode.
+- Live radio from around the world, by country and genre.
+- Videos from PeerTube and media.ccc.de can be kept for studying offline.
 - No Shorts, no endless feed, no recommended videos.
 
 It works with YouTube, PeerTube and media.ccc.de, with no account and no usage statistics. Notes and progress stay on the phone.
