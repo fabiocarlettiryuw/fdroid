@@ -1,0 +1,71 @@
+{
+  "repo": {
+    "timestamp": 1798714867000
+  },
+  "packages": {
+    "io.github.fabiocarlettiryuw.ascoltario": {
+      "metadata": {
+        "lastUpdated": 1798714867000
+      },
+      "versions": {
+        "d988ccfe720f7fd2e5fc005cee5957b6895fa38ef9a3325135c19924af3bca33": {
+          "added": 1798714867000,
+          "file": {
+            "name": "/ascoltario-0.2.1.apk",
+            "sha256": "d988ccfe720f7fd2e5fc005cee5957b6895fa38ef9a3325135c19924af3bca33",
+            "size": 14490461
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.1",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 23,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "io.github.fabiocarlettiryuw.ascoltario.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Videos can come from YouTube, a non-free service. PeerTube and media.ccc.de work too.",
+              "it": "I video possono arrivare da YouTube, un servizio non libero. Funziona anche con PeerTube e media.ccc.de."
+            }
+          },
+          "whatsNew": {
+            "en-US": "Live radio: news, culture and cybersecurity stations, with favourites, a sleep timer and notes.\n",
+            "it": "Arriva la radio: notizie, cultura e cybersecurity in diretta, con preferite, spegnimento a tempo e appunti.\n"
+          }
+        }
+      }
+    }
+  }
+}
