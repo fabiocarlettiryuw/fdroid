@@ -14,7 +14,7 @@
       }
     },
     "address": "https://fabiocarlettiryuw.github.io/fdroid/repo",
-    "timestamp": 1798716157000,
+    "timestamp": 1798718423000,
     "antiFeatures": {
       "NonFreeNet": {
         "name": {
@@ -52,7 +52,7 @@
         ],
         "changelog": "https://github.com/fabiocarlettiryuw/ascoltario/releases",
         "issueTracker": "https://github.com/fabiocarlettiryuw/ascoltario/issues",
-        "lastUpdated": 1798716107000,
+        "lastUpdated": 1798718423000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/fabiocarlettiryuw/ascoltario",
         "webSite": "https://github.com/fabiocarlettiryuw/ascoltario",
@@ -84,6 +84,63 @@
         "preferredSigner": "cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05"
       },
       "versions": {
+        "afcb52c2d74e57c81f044ff03e8508193378d8ae0bcf317f0a794d2aa1b59520": {
+          "added": 1798718423000,
+          "file": {
+            "name": "/ascoltario-0.2.3.apk",
+            "sha256": "afcb52c2d74e57c81f044ff03e8508193378d8ae0bcf317f0a794d2aa1b59520",
+            "size": 14556011
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.3",
+            "versionCode": 5,
+            "usesSdk": {
+              "minSdkVersion": 23,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "io.github.fabiocarlettiryuw.ascoltario.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Videos can come from YouTube, a non-free service. PeerTube and media.ccc.de work too.",
+              "it": "I video possono arrivare da YouTube, un servizio non libero. Funziona anche con PeerTube e media.ccc.de."
+            }
+          },
+          "whatsNew": {
+            "en-US": "Keep videos from PeerTube and media.ccc.de on your phone and study without a connection.\n",
+            "it": "Tieni offline: salva i video di PeerTube e media.ccc.de e studia anche senza rete.\n"
+          }
+        },
         "59c244c41914bf8165c91239fc2288688fcc7fbc1d56089eb606d5c7cb42e36c": {
           "added": 1798716107000,
           "file": {

@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798716157000,
+    "timestamp": 1798718423000,
     "version": 20002,
     "name": "Fabio Carletti aka Ryuw",
     "icon": "icona.png",
@@ -26,7 +26,7 @@
         "Science & Education"
       ],
       "changelog": "https://github.com/fabiocarlettiryuw/ascoltario/releases",
-      "suggestedVersionCode": "4",
+      "suggestedVersionCode": "5",
       "issueTracker": "https://github.com/fabiocarlettiryuw/ascoltario/issues",
       "license": "GPL-3.0-or-later",
       "name": "Ascoltario",
@@ -34,25 +34,71 @@
       "webSite": "https://github.com/fabiocarlettiryuw/ascoltario",
       "added": 1798548529000,
       "packageName": "io.github.fabiocarlettiryuw.ascoltario",
-      "lastUpdated": 1798716107000,
+      "lastUpdated": 1798718423000,
       "localized": {
         "en-US": {
           "description": "Ascoltario is for learning from videos. Type a word: the app finds where it is spoken, highlights it and plays the video from there.\n\n- The transcript follows the voice. Tap a line to jump to it.\n- Notes remember their minute and export to Markdown.\n- Study paths put lessons from different channels in order and are shared as a file.\n- Background playback and an audio-only mode.\n- No Shorts, no endless feed, no recommended videos.\n\nIt works with YouTube, PeerTube and media.ccc.de, with no account and no usage statistics. Notes and progress stay on the phone.\n\nSearch works only on videos with subtitles. The interface is in Italian.\n",
           "icon": "icon_PkCpW5gTRUNKjaPDlqWvMiG7_Gq1EDi6i_ljR0Kbq0k=.png",
           "summary": "Search what is said in videos and jump to the exact sentence",
-          "whatsNew": "Explore thousands of radio stations by country and genre, most popular first.\n"
+          "whatsNew": "Keep videos from PeerTube and media.ccc.de on your phone and study without a connection.\n"
         },
         "it": {
           "description": "Ascoltario serve a studiare con i video. Scrivi una parola: l'app la trova nel parlato, la evidenzia e fa partire il video da quel punto.\n\n- La trascrizione scorre insieme alla voce. Tocca una riga e il video salta l\u00ec.\n- Gli appunti ricordano il minuto e si esportano in Markdown.\n- I percorsi mettono in ordine lezioni di canali diversi e si condividono come file.\n- Funziona in secondo piano e ha la modalit\u00e0 solo audio.\n- Nessuno Short, nessun flusso infinito, nessun video consigliato.\n\nFunziona con YouTube, PeerTube e media.ccc.de, senza account n\u00e9 statistiche d'uso. Appunti e avanzamento restano nel telefono.\n\nLa ricerca funziona solo con i video che hanno i sottotitoli.\n",
           "icon": "icon_PkCpW5gTRUNKjaPDlqWvMiG7_Gq1EDi6i_ljR0Kbq0k=.png",
           "summary": "Cerca nel parlato dei video e riparti dalla frase esatta",
-          "whatsNew": "Esplora migliaia di radio per Paese e genere, con le pi\u00f9 ascoltate in cima.\n"
+          "whatsNew": "Tieni offline: salva i video di PeerTube e media.ccc.de e studia anche senza rete.\n"
         }
       }
     }
   ],
   "packages": {
     "io.github.fabiocarlettiryuw.ascoltario": [
+      {
+        "added": 1798718423000,
+        "apkName": "ascoltario-0.2.3.apk",
+        "hash": "afcb52c2d74e57c81f044ff03e8508193378d8ae0bcf317f0a794d2aa1b59520",
+        "hashType": "sha256",
+        "minSdkVersion": 23,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.fabiocarlettiryuw.ascoltario",
+        "sig": "7fe8011d0947bc4769dfca7dfe75614c",
+        "signer": "cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05",
+        "size": 14556011,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "io.github.fabiocarlettiryuw.ascoltario.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 5,
+        "versionName": "0.2.3"
+      },
       {
         "added": 1798716107000,
         "apkName": "ascoltario-0.2.2.apk",
