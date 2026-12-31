@@ -1,13 +1,70 @@
 {
   "repo": {
-    "timestamp": 1798715875000
+    "timestamp": 1798716157000
   },
   "packages": {
     "io.github.fabiocarlettiryuw.ascoltario": {
       "metadata": {
-        "lastUpdated": 1798714867000
+        "lastUpdated": 1798716107000
       },
       "versions": {
+        "59c244c41914bf8165c91239fc2288688fcc7fbc1d56089eb606d5c7cb42e36c": {
+          "added": 1798716107000,
+          "file": {
+            "name": "/ascoltario-0.2.2.apk",
+            "sha256": "59c244c41914bf8165c91239fc2288688fcc7fbc1d56089eb606d5c7cb42e36c",
+            "size": 14506846
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.2",
+            "versionCode": 4,
+            "usesSdk": {
+              "minSdkVersion": 23,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "cd6c1169c4a5ce0228ee22a1347aeae60d8a3a07392875f9858ccee6d8527b05"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "io.github.fabiocarlettiryuw.ascoltario.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Videos can come from YouTube, a non-free service. PeerTube and media.ccc.de work too.",
+              "it": "I video possono arrivare da YouTube, un servizio non libero. Funziona anche con PeerTube e media.ccc.de."
+            }
+          },
+          "whatsNew": {
+            "en-US": "Explore thousands of radio stations by country and genre, most popular first.\n",
+            "it": "Esplora migliaia di radio per Paese e genere, con le più ascoltate in cima.\n"
+          }
+        },
         "d988ccfe720f7fd2e5fc005cee5957b6895fa38ef9a3325135c19924af3bca33": {
           "added": 1798714867000,
           "file": {
